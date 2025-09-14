@@ -1,0 +1,35 @@
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Vite build output
+build/
+dist/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Env
+.env
+.env.*
+
+# VSCode
+.vscode/
+
+# Logs
+*.log
+
+# Misc
+*.local
+*.cache
+
+# Supabase
+.supabase/
+
+# Optional: ignore coverage, test, and IDE files
+coverage/
+.idea/
+*.swp
